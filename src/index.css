@@ -1,0 +1,23 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  margin-top: 30px;
+}
+
+.table {
+  vertical-align: middle;
+}
+
+.table th {
+  background-color: #e9ecef;
+}
+
+.btn {
+  cursor: pointer;
+}
